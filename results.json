@@ -22,24 +22,24 @@
   "02_truck_replacement": [
     {
       "year": 2022,
-      "new_cnt": 77821,
-      "dereg_cnt": 62842,
-      "new_per_dereg": 1.238,
+      "new_cnt": 97484,
+      "dereg_cnt": 76878,
+      "new_per_dereg": 1.268,
       "new_yoy": null
     },
     {
       "year": 2023,
-      "new_cnt": 77112,
-      "dereg_cnt": 74569,
-      "new_per_dereg": 1.034,
-      "new_yoy": -0.009
+      "new_cnt": 103873,
+      "dereg_cnt": 93375,
+      "new_per_dereg": 1.112,
+      "new_yoy": 0.066
     },
     {
       "year": 2024,
-      "new_cnt": 62173,
-      "dereg_cnt": 71837,
-      "new_per_dereg": 0.865,
-      "new_yoy": -0.194
+      "new_cnt": 79755,
+      "dereg_cnt": 89653,
+      "new_per_dereg": 0.89,
+      "new_yoy": -0.232
     }
   ],
   "03_model_share": [
