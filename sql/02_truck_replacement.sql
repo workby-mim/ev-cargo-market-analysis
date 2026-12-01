@@ -4,7 +4,7 @@ WITH yearly AS (
     SUM(new) AS new_cnt,
     SUM(deregistered) AS dereg_cnt
   FROM truck_monthly
-  WHERE month BETWEEN 4 AND 7
+  WHERE month BETWEEN 3 AND 7
   GROUP BY year
 )
 
