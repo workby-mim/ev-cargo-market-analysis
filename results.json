@@ -1,0 +1,266 @@
+{
+  "01_fuel_shift": [
+    {
+      "year": 2023,
+      "diesel": 138069,
+      "lpg": 27978,
+      "ev": 80778,
+      "diesel_yoy": null,
+      "lpg_yoy": null,
+      "ev_yoy": null
+    },
+    {
+      "year": 2024,
+      "diesel": 60182,
+      "lpg": 73373,
+      "ev": 75101,
+      "diesel_yoy": -0.564,
+      "lpg_yoy": 1.623,
+      "ev_yoy": -0.07
+    }
+  ],
+  "02_truck_replacement": [
+    {
+      "year": 2022,
+      "new_cnt": 77821,
+      "dereg_cnt": 62842,
+      "new_per_dereg": 1.238,
+      "new_yoy": null
+    },
+    {
+      "year": 2023,
+      "new_cnt": 77112,
+      "dereg_cnt": 74569,
+      "new_per_dereg": 1.034,
+      "new_yoy": -0.009
+    },
+    {
+      "year": 2024,
+      "new_cnt": 62173,
+      "dereg_cnt": 71837,
+      "new_per_dereg": 0.865,
+      "new_yoy": -0.194
+    }
+  ],
+  "03_model_share": [
+    {
+      "period": "before (Jun-Aug)",
+      "sea": 122,
+      "competitor_a": 352,
+      "competitor_b": 163,
+      "total": 637,
+      "sea_share": 0.192
+    },
+    {
+      "period": "after (Sep-Nov)",
+      "sea": 170,
+      "competitor_a": 105,
+      "competitor_b": 301,
+      "total": 576,
+      "sea_share": 0.295
+    }
+  ],
+  "04_model_monthly_share": [
+    {
+      "year": 2024,
+      "month": 2,
+      "sea": 0,
+      "competitor_a": 0,
+      "competitor_b": 1,
+      "total": 1,
+      "sea_share": 0.0
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "sea": 28,
+      "competitor_a": 0,
+      "competitor_b": 84,
+      "total": 112,
+      "sea_share": 0.25
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "sea": 25,
+      "competitor_a": 9,
+      "competitor_b": 29,
+      "total": 63,
+      "sea_share": 0.397
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "sea": 64,
+      "competitor_a": 102,
+      "competitor_b": 16,
+      "total": 182,
+      "sea_share": 0.352
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "sea": 48,
+      "competitor_a": 96,
+      "competitor_b": 30,
+      "total": 174,
+      "sea_share": 0.276
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "sea": 41,
+      "competitor_a": 156,
+      "competitor_b": 51,
+      "total": 248,
+      "sea_share": 0.165
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "sea": 33,
+      "competitor_a": 100,
+      "competitor_b": 82,
+      "total": 215,
+      "sea_share": 0.153
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "sea": 45,
+      "competitor_a": 26,
+      "competitor_b": 91,
+      "total": 162,
+      "sea_share": 0.278
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "sea": 57,
+      "competitor_a": 18,
+      "competitor_b": 114,
+      "total": 189,
+      "sea_share": 0.302
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "sea": 68,
+      "competitor_a": 61,
+      "competitor_b": 96,
+      "total": 225,
+      "sea_share": 0.302
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "sea": 84,
+      "competitor_a": 41,
+      "competitor_b": 52,
+      "total": 177,
+      "sea_share": 0.475
+    }
+  ],
+  "05_small_truck_fuel_mix": [
+    {
+      "year": 2021,
+      "diesel": 113101,
+      "lpg": 11668,
+      "ev": 26989,
+      "total": 151758,
+      "ev_share": 0.178
+    },
+    {
+      "year": 2022,
+      "diesel": 109608,
+      "lpg": 9732,
+      "ev": 37297,
+      "total": 156637,
+      "ev_share": 0.238
+    },
+    {
+      "year": 2023,
+      "diesel": 118468,
+      "lpg": 2430,
+      "ev": 43775,
+      "total": 164673,
+      "ev_share": 0.266
+    }
+  ],
+  "06_lpg_launch": [
+    {
+      "year": 2023,
+      "month": 9,
+      "diesel": 8112,
+      "lpg": 0
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "diesel": 8735,
+      "lpg": 1
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "diesel": 12290,
+      "lpg": 0
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "diesel": 7298,
+      "lpg": 2417
+    }
+  ],
+  "07_ev_seasonal_index": [
+    {
+      "month": 1,
+      "seasonal_index": 0.07
+    },
+    {
+      "month": 2,
+      "seasonal_index": 1.13
+    },
+    {
+      "month": 3,
+      "seasonal_index": 1.99
+    },
+    {
+      "month": 4,
+      "seasonal_index": 1.15
+    },
+    {
+      "month": 5,
+      "seasonal_index": 1
+    },
+    {
+      "month": 6,
+      "seasonal_index": 0.99
+    },
+    {
+      "month": 7,
+      "seasonal_index": 1.35
+    },
+    {
+      "month": 8,
+      "seasonal_index": 0.88
+    },
+    {
+      "month": 9,
+      "seasonal_index": 0.86
+    },
+    {
+      "month": 10,
+      "seasonal_index": 1.08
+    },
+    {
+      "month": 11,
+      "seasonal_index": 1
+    },
+    {
+      "month": 12,
+      "seasonal_index": 0.5
+    }
+  ]
+}
